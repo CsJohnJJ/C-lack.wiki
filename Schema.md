@@ -50,19 +50,35 @@
 |-------------|:---------:|--------------------------------|
 | id          |  integer  | not null, primary key          |
 | body        |   string  | not null                       |
-| author_id   |  integer  | not null, indexed, foreign key |
+| author_id   |  integer  | not null, indexed, foreign_key |
 | channel_id  |  integer  | not null, indexed, foreign_key |
 | created_at  |  datetime | not null                       |
 | updated_at  |  datetime | not null                       |
+
 * indexed on author_id, channel_id
 *belongs_to: :user(author_id), :channel(channel_id)
 ***
+# Direct Message
+
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| id          |  integer  | not null, primary key          |
+| name        |   string  | not null                       |
+| users_id    |  integer  | not null, indexed, foreign key |
+| is_group    |  boolean  | inclusion(true/false)          |
+| created_at  |  datetime | not null                       |
+| updated_at  |  datetime | not null                       |
+
+*
+
+***
+
 # Joins Table
 
 | column name | data type | details                        |
 |-------------|:---------:|--------------------------------|
 | id          |  integer  | not null, primary key          |
-| member_id   |  integer  | not null, indexed, foreign key |
+| user_id     |  integer  | not null, indexed, foreign key |
 | sub_id      |  integer  | not null, indexed, foreign key |
 | sub_type    |   string  | not null, indexed              |
 | created_at  |  datetime | not null                       |
