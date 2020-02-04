@@ -3,6 +3,6 @@ C-lack is a Slack clone, which is a collaboration hub that can replace email to 
 
 ***
 * <a href="https://github.com/CsJohnJJ/C-lack/wiki/MVP-List">MVP List</a>
-* <a href="">Schema</a>
+* <a href="https://github.com/CsJohnJJ/C-lack/wiki/Schema">Schema</a>
 
 
