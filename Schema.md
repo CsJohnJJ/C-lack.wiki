@@ -56,7 +56,7 @@
 | updated_at  |  datetime | not null                       |
 
 * indexed on author_id, channel_id
-*belongs_to: :user(author_id), :channel(channel_id)
+* belongs_to: :user(author_id), :channel(channel_id)
 ***
 # Direct Message
 
