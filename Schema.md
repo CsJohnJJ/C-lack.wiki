@@ -23,13 +23,13 @@
 | id           |  integer  | not null, primary key          |
 | name         |   string  | not null                       |
 | description  |   string  | not null                       |
-| creator_id   |  integer  | not null, indexed, foreign_key |
+| admin_id     |  integer  | not null, indexed, foreign_key |
 | is_private   |  boolean  | not null,inclusion[true, false}|
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
 
 * has_many: :users, :messages
-* belongs_to: :creator(creator_id)
+* belongs_to: :admin(admin_id)
 ***
 
 # Messages
