@@ -23,20 +23,26 @@
                 id: 11,
                 body: "Struggle is real",
                 authorId: 1,
-                channelId: 1
-                messageableId: 1
+                channelId: 1,
+                messageableId: 1,
+                parentId: 1,
+                replyId: [1, 2, 3, 4]
             },
             12: {
                 id: 12,
                 body: "I'm your first language",
                 authorId: 2,
                 messageableId: 1
+                parentId: 1,
+                replyId: [1, 2, 3, 4]
             },
             13: {
                 id: 13,
                 body: "First Comment",
                 authorId: 1,
                 messageableId: 2
+                parentId: 1,
+                replyId: [1, 2, 3, 4]
             },
 
         },
