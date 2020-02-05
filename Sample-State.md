@@ -43,6 +43,7 @@
                 name: "general",
                 description: "This is the general channel",
                 creator_id: 1,
+                is_private: false,
                 member_ids: [11, 3],
                 message_ids: [3, 4, 45, 13, 92]
             },
@@ -51,6 +52,7 @@
                 name: "2019-11-18-ny",
                 description: "Welcome to App Academy. This is 11/18 NY cohort space"
                 creator_id: 1,
+                is_private: false,
                 member_ids: [1, 2, 5, 10],
                 message_ids: [12, 14, 35]
             },
