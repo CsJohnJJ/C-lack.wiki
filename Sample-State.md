@@ -5,35 +5,38 @@
                     id: 1,
                     username: "john",
                     email: "john@test.com",
-                    channel_ids: [1,2,3],
-                    message_ids: [1,2,3]
+                    channelIds: [1,2,3],
+                    messageIds: [1,2,3],
+                    directmessageIds: [1, 2, 3]
              },
              2: {
                     id: 2,
                     username: "ruby",
                     email: "ruby@ruby.com",
-                    channel_ids: [2,7],
-                    message_ids: [4,5,7],
+                    channelIds: [2,7],
+                    messageIds: [4,5,7],
+                    directmessageIds: [1, 2, 3]
              },
          }
         messages: {
             11: {
                 id: 11,
                 body: "Struggle is real",
-                author_id: 1,
-                channel_id: 1
+                authorId: 1,
+                channelId: 1
+                messageableId: 1
             },
             12: {
                 id: 12,
                 body: "I'm your first language",
-                author_id: 2,
-                channel_id: 1
+                authorId: 2,
+                messageableId: 1
             },
             13: {
                 id: 13,
                 body: "First Comment",
-                author_id: 1,
-                channel_id: 2
+                authorId: 1,
+                messageableId: 2
             },
 
         },
@@ -42,32 +45,32 @@
                 id: 1,
                 name: "general",
                 description: "This is the general channel",
-                creator_id: 1,
-                is_private: false,
-                member_ids: [11, 3],
-                message_ids: [3, 4, 45, 13, 92]
+                adminId: 1,
+                isPrivate: false,
+                memberIds: [11, 3],
+                messageIds: [3, 4, 45, 13, 92]
             },
             2: {
                 id: 2,
                 name: "2019-11-18-ny",
                 description: "Welcome to App Academy. This is 11/18 NY cohort space"
-                creator_id: 1,
-                is_private: false,
-                member_ids: [1, 2, 5, 10],
-                message_ids: [12, 14, 35]
+                adminId: 1,
+                isPrivate: false,
+                memberIds: [1, 2, 5, 10],
+                messageIds: [12, 14, 35]
             },
 
         },
-       direct_messages: {
+       directMessages: {
             3: {
                 id: 3,
-                member_ids: [4, 1],
-                message_ids: [41, 52, 56,92]
+                memberIds: [4, 1],
+                messageIds: [41, 52, 56,92]
             },
             10: {
                 id: 10,
-                member_ids: [7, 2, 8],
-                message_ids: [78, 79, 103]
+                memberIds: [7, 2, 8],
+                messageIds: [78, 79, 103]
             },
 
         },
