@@ -7,7 +7,7 @@
                     email: "john@test.com",
                     channelIds: [1,2,3],
                     messageIds: [1,2,3],
-                    directmessageIds: [1, 2, 3]
+                    directMessageIds: [1, 2, 3]
              },
              2: {
                     id: 2,
@@ -15,7 +15,7 @@
                     email: "ruby@ruby.com",
                     channelIds: [2,7],
                     messageIds: [4,5,7],
-                    directmessageIds: [1, 2, 3]
+                    directMessageIds: [1, 2, 3]
              },
          }
         messages: {
