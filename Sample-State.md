@@ -72,7 +72,9 @@
 
         },
 
-        ui: {},
+        ui: {
+            loading: true/false
+        },
         errors: {
             login: ["Incorrect username/password combination"],
             message: ["Message body cannot be blank"],
