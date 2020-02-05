@@ -13,7 +13,7 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* has_many: :channels, :workspaces, :messages
+* has_many: :channels, :messages
 ***
 
 # Channels
