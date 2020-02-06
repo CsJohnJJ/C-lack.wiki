@@ -1,7 +1,7 @@
 # HTML
 * GET / StaticPagesController#root
 # API Endpoints
-* GET /api/users - Returns the member list of channels or dms
+* GET /api/users - Returns the member list of channels or dms (UsersController#index)
 * POST /api/users - Sign up (UsersController#create)
 * PATCH /api/users/:id - Edit current user profile (UsersController#update)
 * DELETE /api/users/:id - Delete current user (UsersController#delete)
