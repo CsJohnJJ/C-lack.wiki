@@ -19,7 +19,7 @@ The following routes, defined in App, will render components between NavBar and 
    * Message Id that belongs to this channel
    * Create Message Form
  * /dm/:id
-   * Direst Message Show 
+   * Direct Message Show 
    * Create Message Form
    * Message Id that belongs to this channel
  * /user/:id
