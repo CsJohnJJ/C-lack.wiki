@@ -22,7 +22,7 @@
 |--------------|:---------:|--------------------------------|
 | id           |  integer  | not null, primary key          |
 | name         |   string  | not null                       |
-| description  |   string  | not null                       |
+| description  |   string  |                                |
 | admin_id     |  integer  | not null, indexed, foreign_key |
 | is_private   |  boolean  | not null,inclusion[true, false}|
 | created_at   |  datetime | not null                       |
