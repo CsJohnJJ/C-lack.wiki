@@ -39,8 +39,8 @@
 | id              |  integer  | not null, primary key   |
 | user_id         |  integer  | not null, foreign key   |
 | body            |    text   | not null                |
-| messageble_id   |  integer  | not null, foreign key   |
-| messageble_type |  string   | not null                |
+| messageble_id   |  integer  | foreign key             |
+| messageble_type |  string   |                         |
 | created_at      |  datetime | not null                |
 | updated_at      |  datetime | not null                |
 
