@@ -34,15 +34,15 @@
 
 # Messages
 
-| column name     | data type | details                        |
-|-----------------|:---------:|--------------------------------|
-| id              |  integer  | not null, primary key          |
-| user_id         |  integer  | not null, indexed, foreign key |
-| body            |    text   | not null                       |
-| messageble_id   |  integer  | not null, indexed, foreign key |
-| messageble_type |  string   | not null                       |
-| created_at      |  datetime | not null                       |
-| updated_at      |  datetime | not null                       |
+| column name     | data type | details                 |
+|-----------------|:---------:|-------------------------|
+| id              |  integer  | not null, primary key   |
+| user_id         |  integer  | not null, foreign key   |
+| body            |    text   | not null                |
+| messageble_id   |  integer  | not null, foreign key   |
+| messageble_type |  string   | not null                |
+| created_at      |  datetime | not null                |
+| updated_at      |  datetime | not null                |
 
 * messageble refers to polymorphic association between messages and either channel or DM
 
