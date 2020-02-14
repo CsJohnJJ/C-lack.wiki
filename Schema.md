@@ -38,6 +38,7 @@
 |-----------------|:---------:|-------------------------|
 | id              |  integer  | not null, primary key   |
 | user_id         |  integer  | not null, foreign key   |
+| parent_id       |  string   | foreign key             |
 | body            |    text   | not null                |
 | messageble_id   |  integer  | foreign key             |
 | messageble_type |  string   |                         |
