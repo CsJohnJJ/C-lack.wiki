@@ -41,7 +41,6 @@
 | body            |    text   | not null                       |
 | messageble_id   |  integer  | not null, indexed, foreign key |
 | messageble_type |  string   | not null                       |
-| parent_id       |  integer  | not null, indexed, foreign key |
 | created_at      |  datetime | not null                       |
 | updated_at      |  datetime | not null                       |
 
